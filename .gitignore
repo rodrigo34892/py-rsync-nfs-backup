@@ -5,4 +5,5 @@ py-rsync-nfs-backup/
 *.swp
 *.swo
 __pycache__/
-*.pyc
+*.pyc.env
+.env
