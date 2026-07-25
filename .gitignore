@@ -1,0 +1,8 @@
+.env
+.venv/
+py-rsync-nfs-backup/
+*.log
+*.swp
+*.swo
+__pycache__/
+*.pyc
