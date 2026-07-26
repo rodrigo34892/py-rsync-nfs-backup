@@ -14,9 +14,9 @@ class NotificadorEmail:
 
         self.smtp_server = "smtp.gmail.com"
         self.smtp_port = 587
-        self.remetente = "rodrigo59130@gmail.com"
-        self.senha = "bicgoxuiaktiooin"
-        self.destinatario = "ro142008z@gmail.com"
+        self.remetente = "(email remetente)"
+        self.senha = "(chave app do email remetente)"
+        self.destinatario = "(email destinatario)"
 
     def construir_mensagem(self, status, mensagem):
         msg = MIMEMultipart()

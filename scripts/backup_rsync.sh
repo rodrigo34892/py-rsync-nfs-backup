@@ -1,14 +1,7 @@
-#!/bin/bash
-
-# Carrega as variáveis de ambiente do .env
-if [ -f ".env" ]; then
-    source .env
-fi
-
 # Parte das variáveis
 
-IP_SERVIDOR_REMOTO="192.168.1.7"
-USUARIO_SERVIDOR_REMOTO="kali"
+IP_SERVIDOR_REMOTO=""
+USUARIO_SERVIDOR_REMOTO=""
 DIRETORIO_SERVIDOR_REMOTO="/srv/share_rocky"
 DIRETORIO_BACKUP_LOCAL="/srv/enviar_email"
 ARQUIVO_DE_LOG="backup_rsync.log"
